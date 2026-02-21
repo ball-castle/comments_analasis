@@ -1,0 +1,8 @@
+﻿stage,count
+raw_total,10625
+non_empty,10542
+topic_relevant,10238
+length_valid,4953
+meaningful_valid,4882
+deduplicated,4837
+final_kept,4837

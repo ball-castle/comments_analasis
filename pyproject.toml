@@ -1,0 +1,24 @@
+[project]
+name = "data"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas",
+    "numpy",
+    "pyyaml",
+    "matplotlib",
+    "seaborn",
+    "jieba",
+    "snownlp",
+    "gensim",
+    "wordcloud",
+    "pyldavis",
+    "opencc-python-reimplemented",
+    "plotly",
+    "networkx",
+    "scikit-learn",
+    "openpyxl",
+    "python-docx",
+]

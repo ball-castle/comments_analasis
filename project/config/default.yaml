@@ -1,0 +1,186 @@
+analysis:
+  timezone: Asia/Shanghai
+  seed: 42
+  min_comment_length: 5
+  top_level_parent_value: "0"
+  noise_words:
+    - 武汉大学
+    - 武大
+filters:
+  require_white_in_comment: false
+  reject_if_black_in_comment: true
+  white_keywords:
+    - 叶开泰
+    - 中医
+    - 中药
+    - 文旅
+    - 汉方
+    - 养生
+    - 老字号
+    - 非遗
+    - 膏方
+    - 街区
+    - 药材
+    - 打卡
+  black_keywords:
+    - 黄鹤楼
+    - 长江灯光秀
+    - 阿信
+    - 牛排大王
+    - 我的世界
+    - 江汉路
+    - 演唱会
+    - 回家过年
+    - 下雪
+    - 武昌
+    - 武武
+    - 武汉大学
+    - 华中科技大学
+  meaningless_patterns:
+    - '^\\s*$'
+    - '^[哈啊嗯哦呵]+$'
+    - '^(\\[.*?\\])+$'
+    - '^[\\W_]+$'
+  remove_url_pattern: 'https?://\\S+'
+  remove_mention_pattern: '@[^\\s:：,，。！？!?#]+'
+  remove_topic_pattern: '#[^#\\s]+'
+sentiment:
+  positive_threshold: 0.6
+  negative_threshold: 0.4
+topic:
+  k_min: 3
+  k_max: 7
+  lda_passes: 40
+  lda_iterations: 500
+  coherence_processes: 1
+  pyldavis_n_jobs: 1
+  min_token_len: 2
+visual:
+  colors:
+    primary: '#6B8E6B'
+    secondary: '#A84C3A'
+    neutral: '#F5F0E8'
+    accent: '#1E3A5F'
+    gold: '#C8A951'
+  font_candidates:
+    - C:/Windows/Fonts/msyh.ttc
+    - C:/Windows/Fonts/simhei.ttf
+    - C:/Windows/Fonts/simsun.ttc
+  figure:
+    inplot_title: false
+  wordcloud:
+    shape: herb_gourd
+    shape_strict: true
+    width: 1200
+    height: 720
+  semantic_network:
+    color_mode: degree_green
+    node_cmap: Greens
+    edge_color: '#6B8E6B'
+    label_color: '#1E3A5F'
+aspects:
+  product:
+    - 膏方
+    - 养生茶
+    - 中药
+    - 药材
+    - 功效
+    - 问诊
+    - 产品
+  culture:
+    - 中医文化
+    - 非遗
+    - 老字号
+    - 传承
+    - 展演
+    - 互动
+  environment:
+    - 环境
+    - 氛围
+    - 建筑
+    - 布置
+    - 沉浸
+    - 打卡
+  service:
+    - 服务
+    - 态度
+    - 讲解
+    - 专业
+    - 工作人员
+    - 排队
+  value:
+    - 价格
+    - 门票
+    - 性价比
+    - 贵
+    - 划算
+    - 消费
+  transport:
+    - 停车
+    - 地铁
+    - 交通
+    - 方便
+    - 可达
+insights:
+  demand:
+    functional:
+      - 养生
+      - 功效
+      - 问诊
+      - 疗效
+      - 调理
+    emotional:
+      - 认同
+      - 国潮
+      - 文化
+      - 沉浸
+      - 感觉
+    social:
+      - 打卡
+      - 分享
+      - 亲子
+      - 情侣
+      - 闺蜜
+    experiential:
+      - DIY
+      - 互动
+      - 体验课
+      - 展览
+      - 沉浸式
+  expectation_triggers:
+    - 希望
+    - 建议
+    - 如果
+    - 要是
+    - 期待
+  pain_exclude_words:
+    - 武汉
+    - 武汉大学
+    - 叶开泰
+    - 文旅
+    - 中医
+    - 中药
+    - 可以
+    - 怎么
+    - 什么
+    - 没有
+    - 不是
+    - 还有
+    - 哪里
+    - 知道
+    - 请问
+    - 是不是
+    - 这里
+    - 时候
+    - 看到
+    - 不会
+    - 看看
+    - 这么
+    - 自己
+    - 明天
+    - 今天
+    - 全国
+    - 活动
+    - 不要
+    - 有人
+    - 大家

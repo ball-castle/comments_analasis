@@ -1,0 +1,15 @@
+pandas
+numpy
+pyyaml
+matplotlib
+seaborn
+jieba
+snownlp
+gensim
+wordcloud
+pyLDAvis
+opencc-python-reimplemented
+plotly
+networkx
+scikit-learn
+openpyxl

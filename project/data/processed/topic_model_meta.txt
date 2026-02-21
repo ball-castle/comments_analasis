@@ -1,0 +1,2 @@
+best_k=4
+best_coherence=0.532881
