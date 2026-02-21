@@ -1,0 +1,31 @@
+name: smoke
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install uv
+        run: pip install uv
+
+      - name: Sync dependencies
+        run: uv sync --frozen
+
+      - name: CLI smoke tests
+        run: |
+          uv run python project/scripts/run_all.py --help
+          uv run python project/scripts/01_data_cleaning.py --help
+          uv run python project/scripts/07_dashboard_report.py --help
+          uv run python main.py --help
+          uv run python -m compileall project/scripts main.py

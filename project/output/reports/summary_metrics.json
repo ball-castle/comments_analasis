@@ -1,0 +1,13 @@
+{
+  "raw_total": 10625,
+  "clean_total": 4837,
+  "top_level_total": 2062,
+  "reply_total": 2775,
+  "unique_users": 3882,
+  "sentiment_positive_ratio": 0.5194,
+  "sentiment_neutral_ratio": 0.1872,
+  "sentiment_negative_ratio": 0.2934,
+  "best_topic_k": 4,
+  "best_topic_coherence": 0.5328811159192313,
+  "top_pain_point": "过年"
+}

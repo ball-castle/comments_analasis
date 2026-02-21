@@ -1,7 +1,7 @@
 [project]
-name = "data"
+name = "ykt-douyin-comment-analysis"
 version = "0.1.0"
-description = "Add your description here"
+description = "Showcase repository for Douyin comment analytics on Yekaitai TCM cultural tourism."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

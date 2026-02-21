@@ -1,0 +1,8 @@
+﻿check,passed
+funnel_monotonic,True
+comment_id_unique,True
+like_count_numeric,True
+create_time_parseable,True
+figures_complete_12,True
+sentiment_has_three_classes,True
+coherence_has_optimum,True
